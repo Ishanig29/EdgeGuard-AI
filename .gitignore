@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+frontend/dist/
+ml/artifacts/*.tflite
+ml/artifacts/*.keras
+ml/artifacts/*.h5
+llm/adapters/
+llm/models/
+*.gguf
+*.safetensors
+data/raw/
+.env
+*.log

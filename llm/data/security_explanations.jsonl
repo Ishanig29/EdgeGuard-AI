@@ -1,0 +1,6 @@
+{"prompt": "Repeated SYN packets to many ports on one host in 10 seconds", "response": "Consistent with a port scan. Reconnaissance usually precedes exploitation, so review which services are exposed and rate-limit the source."}
+{"prompt": "Thousands of short requests per second from a small IoT subnet", "response": "Consistent with a volumetric flood (DoS). Rate-limit the source and isolate affected devices if the service degrades."}
+{"prompt": "Device contacts the same external host every 60 seconds with fixed-size packets", "response": "Consistent with C2 beaconing from a compromised device. Isolate the device and check its recent outbound connections."}
+{"prompt": "Normal sensor telemetry at its usual interval and size", "response": "Traffic matches the device's normal baseline. No action required."}
+{"prompt": "Failed logins from a single address followed by one success", "response": "Possible credential brute force with a successful guess. Lock the account, reset credentials, and review the session."}
+{"prompt": "Sudden 10x increase in DNS queries with long random subdomains", "response": "Possible DNS tunnelling or data exfiltration. Block the resolver path and inspect the device."}
